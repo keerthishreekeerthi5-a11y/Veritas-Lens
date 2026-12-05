@@ -1,0 +1,6 @@
+{
+  "name": "Veritas Lens",
+  "description": "AI-powered multimodal misinformation detection and fact verification platform combining EXIF forensics, computer vision, OCR, NLP claim extraction, and web-grounded evidence synthesis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
